@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Chicago Library Workspaces",
+  "short_name": "Library Workspaces",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f3ef",
+  "theme_color": "#205c50",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
